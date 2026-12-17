@@ -18,7 +18,7 @@ I build AI systems that engineers and managers use in their daily work, drawing 
 | --- | --- |
 | [Uni-Co](https://github.com/RamezAlhinn/uni-co) | Multi-agent study assistant for THI students: LangGraph supervisor on AWS Bedrock, Moodle automation via Microsoft SSO, human-in-the-loop approvals (TUM.ai Makeathon 2026) |
 | [AI-Based-Data-Fusion](https://github.com/RamezAlhinn/AI-Based-Data-Fusion) | Camera–LiDAR fusion in ROS 2 with PointPainting, DBSCAN clustering and AB3DMOT tracking (M.Eng. team project) |
-| [Autonomous-RC](https://github.com/RamezAlhinn/Autonomous-RC) | A physical RC car made autonomous with ROS 2, ros2_control, custom Arduino firmware and C++ |
+| [Autonomous-RC](https://github.com/RamezAlhinn/Autonomous-RC) | A physical RC car made autonomous with ROS 2, ros2_control and C++, on Arduino firmware adapted from the Audi Autonomous Driving Cup |
 | [Decision-Making-Agents](https://github.com/RamezAlhinn/Decision-Making-Agents) | Q-learning and DQN agents; the DQN reaches the goal in 50/50 test runs on the optimal route |
 | [AI-ThreatDetection](https://github.com/RamezAlhinn/AI-ThreatDetection) | LLM agent that analyses security logs and explains its findings |
 
