@@ -12,8 +12,6 @@ I build AI systems that engineers and managers use in their daily work, drawing 
 - **Magna Electronics:** PMAgent, a natural-language agent over PTC Windchill and Microsoft Planner used by the project-management team. It is deployed on-premises and requires human approval before every write.
 - **Bachelor thesis (Magna Electronics):** a C++ simulation framework for integration testing on ROS 2 and ADTF, grade 1.3.
 
-Company code is private. The projects below are public.
-
 ## Featured projects
 
 | Project | Description |
