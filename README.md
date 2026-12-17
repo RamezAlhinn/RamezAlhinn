@@ -1,28 +1,32 @@
-# 👋 Hey, I'm Ramez
+# Hi, I'm Ramez
 
-**AI & Software Engineer · Autonomous Systems · Builder**
+**AI Engineer: agentic systems for engineering and enterprise tools**
 
-Master's student · Working student at **Magna Electronics**
+Working student at **BMW Group** (AI & automation in vehicle design) · M.Eng. student in AI Engineering of Autonomous Systems at Technische Hochschule Ingolstadt
 
-*Building things that work — from AI agents to autonomous robots.*
+I turn unfamiliar engineering problems into AI systems that people actually use, built on a background in safety-critical automotive software (C++, ROS 2, ADTF).
 
----
+## Recent work
 
-## 🧠 What I Do
+- **BMW Group:** AI pipeline that turns designer sketches into 3D meshes; mesh segmentation evaluated against VRED ground-truth models; a design knowledge base with keyword + embedding search and a hybrid RAG assistant.
+- **Magna Electronics:** AI agents that help project managers and ask before they change anything
+- **Earlier:** a C++ simulation framework for ROS 2 and ADTF (bachelor thesis, grade 1.3) and QA automation at e.solutions.
 
-AI agents · RAG pipelines · ROS2 robotics · Full-stack development
+Company code is private. The repositories below are my public work.
 
-## 📌 Projects
+## Featured projects
 
-- **AI-ThreatDetection** — LLM-powered security agent
-- **lightweight-ai-plugins** — Modular edge AI framework
-- **Autonomous-RC** — ROS2 autonomous vehicle
-- **Micronavigator** — Path planning for robots
+| Project | What it is |
+| --- | --- |
+| [AI-Based-Data-Fusion](https://github.com/RamezAlhinn/AI-Based-Data-Fusion) | Camera–LiDAR fusion in ROS 2: PointPainting, DBSCAN clustering and AB3DMOT tracking (M.Eng. team project) |
+| [Autonomous-RC](https://github.com/RamezAlhinn/Autonomous-RC) | A physical RC car turned autonomous: ROS 2, ros2_control, custom Arduino firmware, C++ |
+| [Decision-Making-Agents](https://github.com/RamezAlhinn/Decision-Making-Agents) | Q-learning and DQN agents with documented experiments |
+| [AI-ThreatDetection](https://github.com/RamezAlhinn/AI-ThreatDetection) | An LLM agent that analyses security logs and explains its findings |
 
-## ⚙️ Toolbox
+## Toolbox
 
-Python · TypeScript · C++ · React · FastAPI · ROS2 · Docker · PyTorch
+Python · C++17/20 · TypeScript · FastAPI · LangGraph · MCP · RAG · PyTorch · ROS 2 · ADTF · Docker · Azure AI Foundry · AWS Bedrock
 
----
+## Contact
 
-*Exploring AI agents, automation, and adaptive systems.*
+[LinkedIn](https://www.linkedin.com/in/ramezalhinn) · [ramezalhinn.com](https://ramezalhinn.com/) · ramez.hn5@gmail.com
