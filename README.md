@@ -19,6 +19,7 @@ Company code is private. The repositories below are my public work.
 | Project | What it is |
 | --- | --- |
 | [AI-Based-Data-Fusion](https://github.com/RamezAlhinn/AI-Based-Data-Fusion) | Camera–LiDAR fusion in ROS 2: PointPainting, DBSCAN clustering and AB3DMOT tracking (M.Eng. team project) |
+| [Uni-Co](https://github.com/RamezAlhinn/uni-co) | An autonomous study assistant for THI students: a LangGraph multi-agent supervisor on AWS Bedrock, with Moodle automation through SSO (TUM.ai Makeathon 2026) |
 | [Autonomous-RC](https://github.com/RamezAlhinn/Autonomous-RC) | A physical RC car turned autonomous: ROS 2, ros2_control, custom Arduino firmware, C++ |
 | [Decision-Making-Agents](https://github.com/RamezAlhinn/Decision-Making-Agents) | Q-learning and DQN agents with documented experiments |
 | [AI-ThreatDetection](https://github.com/RamezAlhinn/AI-ThreatDetection) | An LLM agent that analyses security logs and explains its findings |
