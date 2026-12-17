@@ -12,8 +12,6 @@ I build AI systems that engineers and managers use in their daily work, drawing 
 - **Magna Electronics:** AI agents that help project managers and ask before they change anything
 - **Bachelor thesis (Magna Electronics):** a C++ simulation framework for integration testing on ROS 2 and ADTF, grade 1.3.
 
-Company code is private. The projects below are public.
-
 ## Featured projects
 
 | Project | Description |
