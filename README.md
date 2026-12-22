@@ -25,15 +25,15 @@ They live inside the tools engineers and project managers already use. I learned
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/RamezAlhinn/Micronavigator"><img src="https://raw.githubusercontent.com/RamezAlhinn/Micronavigator/main/docs/media/maze_navigation.gif" width="85%" alt="Robot following its planned path through a maze"></a></td>
-    <td><b><a href="https://github.com/RamezAlhinn/Micronavigator">Micronavigator</a></b><br>Path planning with potential fields that takes the robot's own size into account. It plans a collision-free route through this maze in about 60 ms.<br><br><code>Python</code> <code>Path planning</code></td>
+    <td><b><a href="https://github.com/RamezAlhinn/Micronavigator">Micronavigator</a></b><br>A* search guided by a potential field, so the robot heads for the goal and keeps its distance from walls. It plans this maze in about 50 ms, 2% longer than the shortest possible route.<br><br><code>Python</code> <code>Path planning</code></td>
   </tr>
 </table>
 
 ## More to read
 
 - **[AI-Based-Data-Fusion](https://github.com/RamezAlhinn/AI-Based-Data-Fusion):** camera–LiDAR fusion in ROS 2 with 3D detection and tracking, built by a team of four. Includes the learned detector we tried first and why we dropped it.
-- **[Autonomous-RC](https://github.com/RamezAlhinn/Autonomous-RC):** a physical RC car made autonomous with ROS 2, ros2_control and C++, on firmware adapted from the Audi Autonomous Driving Cup.
-- **[AI-ThreatDetection](https://github.com/RamezAlhinn/AI-ThreatDetection):** an LLM agent that reads security logs and explains what it flags.
+- **[Autonomous-RC](https://github.com/RamezAlhinn/Autonomous-RC):** a physical RC car driven through ROS 2. A C++ hardware interface, adapted from the official ros2_control CarlikeBot example, talks to two Arduino boards for steering, throttle and wheel encoders.
+- **[AI-ThreatDetection](https://github.com/RamezAlhinn/AI-ThreatDetection):** a proof of concept in which an LLM classifies security log lines and explains each verdict, with a rule-based mode for offline use.
 
 **Toolbox:** Python, C++17/20, TypeScript, LangGraph, MCP, RAG, PyTorch, FastAPI, ROS 2, ADTF, Docker, Azure AI Foundry, AWS Bedrock
 
