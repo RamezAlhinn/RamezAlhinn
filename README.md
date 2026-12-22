@@ -1,34 +1,40 @@
-# Ramez Alhinn
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="A LiDAR beam sweeps across the scene and reveals the name Ramez Alhinn as a point cloud. A tracking box labelled AI engineer locks on, then an agent asks for approval before it writes.">
+</picture>
 
-**AI Engineer · Agentic systems for engineering and enterprise tools**
+I build AI agents into the tools engineers and project managers already use. I came to this from automotive software: C++ simulation, ADAS testing and LiDAR perception. That's why my agents ask before they write.
 
-Working student at **BMW Group** (AI & Automation in Vehicle Design) · M.Eng. in AI Engineering of Autonomous Systems, Technische Hochschule Ingolstadt
+- **Now, BMW Group:** agentic AI that helps automate the creation of engineering designs
+- **Before, Magna Electronics:** AI agents that help project managers and ask before they change anything
+- **Before that:** a C++ simulation framework that runs on both ROS 2 and ADTF (bachelor thesis, grade 1.3)
+- **Alongside:** M.Eng. in AI Engineering of Autonomous Systems at Technische Hochschule Ingolstadt
 
-I build AI agents into the tools engineers and project managers already use, drawing on four years of automotive software engineering at e.solutions, Magna Electronics and BMW.
+## Things you can watch run
 
-## Experience highlights
+<table>
+  <tr>
+    <td width="46%"><img src="assets/uni-co.gif" width="100%" alt="Uni-Co answering a question about this semester's Moodle courses"></td>
+    <td><b>Uni-Co</b><br>A study assistant that logs into the university's real systems. A LangGraph supervisor routes each request to one of four specialist agents, and nothing is sent until the student approves it. Two people, 48 hours, TUM.ai Makeathon 2026.<br><br><code>LangGraph</code> <code>AWS Bedrock</code> <code>FastAPI</code> <code>Playwright</code></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/RamezAlhinn/Decision-Making-Agents"><img src="https://raw.githubusercontent.com/RamezAlhinn/Decision-Making-Agents/main/project_b/solution.gif" width="70%" alt="DQN agent crossing a continuous maze"></a></td>
+    <td><b><a href="https://github.com/RamezAlhinn/Decision-Making-Agents">Decision-Making-Agents</a></b><br>A DQN that crosses a continuous maze. The first version never reached the goal once. The final one gets there in 50 of 50 test runs, on the shortest route, and the README documents every failure in between.<br><br><code>PyTorch</code> <code>Reinforcement learning</code></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/RamezAlhinn/Micronavigator"><img src="https://raw.githubusercontent.com/RamezAlhinn/Micronavigator/main/docs/media/maze_navigation.gif" width="85%" alt="Robot following its planned path through a maze"></a></td>
+    <td><b><a href="https://github.com/RamezAlhinn/Micronavigator">Micronavigator</a></b><br>Path planning with potential fields that takes the robot's own size into account. It plans a collision-free route through this maze in about 60 ms.<br><br><code>Python</code> <code>Path planning</code></td>
+  </tr>
+</table>
 
-- **BMW Group:** agentic AI systems that help automate the creation of engineering designs.
-- **Magna Electronics:** AI agents that help project managers and ask before they change anything
-- **Bachelor thesis (Magna Electronics):** a C++ simulation framework for integration testing on ROS 2 and ADTF, grade 1.3.
+## More to read
 
-## Featured projects
+- **[AI-Based-Data-Fusion](https://github.com/RamezAlhinn/AI-Based-Data-Fusion):** camera–LiDAR fusion in ROS 2 with 3D detection and tracking, built by a team of four. Includes the learned detector we tried first and why we dropped it.
+- **[Autonomous-RC](https://github.com/RamezAlhinn/Autonomous-RC):** a physical RC car made autonomous with ROS 2, ros2_control and C++, on firmware adapted from the Audi Autonomous Driving Cup.
+- **[AI-ThreatDetection](https://github.com/RamezAlhinn/AI-ThreatDetection):** an LLM agent that reads security logs and explains what it flags.
 
-| Project | Description |
-| --- | --- |
-| [Uni-Co](https://github.com/RamezAlhinn/uni-co) | Multi-agent study assistant for THI students: LangGraph supervisor on AWS Bedrock, Moodle automation via Microsoft SSO, human-in-the-loop approvals (TUM.ai Makeathon 2026) |
-| [AI-Based-Data-Fusion](https://github.com/RamezAlhinn/AI-Based-Data-Fusion) | Camera–LiDAR fusion in ROS 2 with PointPainting, DBSCAN clustering and AB3DMOT tracking (M.Eng. team project) |
-| [Autonomous-RC](https://github.com/RamezAlhinn/Autonomous-RC) | A physical RC car made autonomous with ROS 2, ros2_control and C++, on Arduino firmware adapted from the Audi Autonomous Driving Cup |
-| [Decision-Making-Agents](https://github.com/RamezAlhinn/Decision-Making-Agents) | Q-learning and DQN agents; the DQN reaches the goal in 50/50 test runs on the optimal route |
-| [AI-ThreatDetection](https://github.com/RamezAlhinn/AI-ThreatDetection) | LLM agent that analyses security logs and explains its findings |
+**Toolbox:** Python, C++17/20, TypeScript, LangGraph, MCP, RAG, PyTorch, FastAPI, ROS 2, ADTF, Docker, Azure AI Foundry, AWS Bedrock
 
-## Toolbox
+**Say hello:** [ramezalhinn0@gmail.com](mailto:ramezalhinn0@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ramezalhinn) · [ramezalhinn.com](https://ramezalhinn.com/)
 
-- **AI:** LLM agents · MCP · RAG · LangGraph · PyTorch
-- **Software:** Python · C++17/20 · TypeScript · FastAPI
-- **Automotive & robotics:** ROS 2 · ADTF · VectorCAST
-- **Cloud & infrastructure:** Azure AI Foundry · AWS Bedrock · Docker
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/ramezalhinn) · [ramezalhinn.com](https://ramezalhinn.com/) · [ramezalhinn0@gmail.com](mailto:ramezalhinn0@gmail.com)
+<sub>The banner is one SVG with no scripts, drawn by <a href="tools/make_banner.py">make_banner.py</a>.</sub>
