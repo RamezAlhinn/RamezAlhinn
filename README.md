@@ -4,11 +4,11 @@
 
 Working student at **BMW Group** (AI & Automation in Vehicle Design) · M.Eng. in AI Engineering of Autonomous Systems, Technische Hochschule Ingolstadt
 
-I build AI systems that engineers and managers use in their daily work, drawing on four years of automotive software engineering at e.solutions, Magna Electronics and BMW.
+I build AI agents into the tools engineers and project managers already use, drawing on four years of automotive software engineering at e.solutions, Magna Electronics and BMW.
 
 ## Experience highlights
 
-- **BMW Group:** an AI pipeline that turns designer sketches into 3D meshes, mesh segmentation evaluated against VRED ground-truth models, and a design knowledge base with keyword + embedding search and a hybrid RAG assistant.
+- **BMW Group:** agentic AI systems that help automate the creation of engineering designs.
 - **Magna Electronics:** AI agents that help project managers and ask before they change anything
 - **Bachelor thesis (Magna Electronics):** a C++ simulation framework for integration testing on ROS 2 and ADTF, grade 1.3.
 
