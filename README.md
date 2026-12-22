@@ -16,8 +16,8 @@ They live inside the tools engineers and project managers already use. I learned
 
 <table>
   <tr>
-    <td width="46%"><img src="assets/uni-co.gif" width="100%" alt="Uni-Co answering a question about this semester's Moodle courses"></td>
-    <td><b>Uni-Co</b><br>A study assistant that logs into the university's real systems. A LangGraph supervisor routes each request to one of four specialist agents, and nothing is sent until the student approves it. Two people, 48 hours, TUM.ai Makeathon 2026.<br><br><code>LangGraph</code> <code>AWS Bedrock</code> <code>FastAPI</code> <code>Playwright</code></td>
+    <td width="46%"><a href="https://github.com/RamezAlhinn/uni-co"><img src="assets/uni-co.gif" width="100%" alt="Uni-Co answering a question about this semester's Moodle courses"></a></td>
+    <td><b><a href="https://github.com/RamezAlhinn/uni-co">Uni-Co</a></b><br>A study assistant that logs into the university's real systems. A LangGraph supervisor routes each request to one of four specialist agents, and nothing is sent until the student approves it. Two people, 48 hours, TUM.ai Makeathon 2026.<br><br><code>LangGraph</code> <code>AWS Bedrock</code> <code>FastAPI</code> <code>Playwright</code></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/RamezAlhinn/Decision-Making-Agents"><img src="https://raw.githubusercontent.com/RamezAlhinn/Decision-Making-Agents/main/project_b/solution.gif" width="70%" alt="DQN agent crossing a continuous maze"></a></td>
