@@ -1,9 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="A LiDAR beam sweeps across the scene and reveals the name Ramez Alhinn as a point cloud. A tracking box labelled AI engineer locks on, then an agent asks for approval before it writes.">
+  <img src="assets/banner-light.svg" width="100%" alt="Ramez Alhinn, AI engineer. A LiDAR beam reveals the name as a point cloud while a car and a pedestrian are tracked below it. An agent asks: job's done, may I ship it? Yes. Shipped, with permission.">
 </picture>
 
-I build AI agents into the tools engineers and project managers already use. I came to this from automotive software: C++ simulation, ADAS testing and LiDAR perception. That's why my agents ask before they write.
+### I build AI agents that do the work, then ask before they ship it.
+
+They live inside the tools engineers and project managers already use. I learned that caution in automotive software, writing C++ simulation and ADAS tests, where nobody ships on trust.
 
 - **Now, BMW Group:** agentic AI that helps automate the creation of engineering designs
 - **Before, Magna Electronics:** AI agents that help project managers and ask before they change anything
